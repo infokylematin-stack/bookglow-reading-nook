@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { useState, type ReactNode } from "react";
 import { ArrowRight, ArrowUpRight, Check } from "lucide-react";
-import { BRAND, books, genres, posts, prep, services, steps, img } from "@/lib/site";
+import { BRAND, PARTNER, books, genres, posts, prep, services, steps, img } from "@/lib/site";
 
 export const btnDark = "inline-flex items-center gap-2 rounded-sm bg-primary px-6 py-3.5 text-sm font-medium text-primary-foreground transition hover:opacity-90";
 export const btnLight = "inline-flex items-center gap-2 rounded-sm border bg-card px-6 py-3.5 text-sm font-medium text-foreground transition hover:bg-muted";
@@ -97,11 +97,19 @@ export function AuthorSpot() {
     <section className="bg-secondary py-24">
       <div className="container-x grid items-center gap-14 md:grid-cols-2">
         <div>
-          <SectionHead eyebrow="Behind the pages" title={<>Meet the mind <br /><em>behind the stories.</em></>} text="Every book begins with a person and a perspective. Kyle Matin Media makes space for the inspirations, questions, and quiet moments behind the work—and puts the right readers in front of them." />
+          <SectionHead eyebrow="Behind the pages" title={<>Meet the people <br /><em>behind the stories.</em></>} text="Every book begins with a person and a perspective. Kyle Matin Media makes space for the inspirations, questions, and quiet moments behind the work—and puts the right readers in front of them." />
           <div className="mt-10 border-t pt-8">
-            <p className="text-xs text-muted-foreground">Founder · {BRAND} Media</p>
-            <h3 className="mt-2 text-3xl">{BRAND}</h3>
-            <p className="mt-2 text-sm text-muted-foreground">Book promotion, author visibility, and publishing support—built around getting great books discovered.</p>
+            <div className="grid gap-8 sm:grid-cols-2">
+              <div>
+                <p className="text-xs text-muted-foreground">Founder · {BRAND} Media</p>
+                <h3 className="mt-2 text-3xl">{BRAND}</h3>
+              </div>
+              <div>
+                <p className="text-xs text-muted-foreground">Partner · {BRAND} Media</p>
+                <h3 className="mt-2 text-3xl">{PARTNER}</h3>
+              </div>
+            </div>
+            <p className="mt-4 text-sm text-muted-foreground">Book promotion, author visibility, and publishing support—built around getting great books discovered.</p>
             <Link to="/contact" className="mt-5 inline-flex items-center gap-1 text-sm font-medium underline underline-offset-4">Talk to {BRAND}</Link>
           </div>
         </div>

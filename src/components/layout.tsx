@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, Menu, X } from "lucide-react";
 import { useState } from "react";
-import { BRAND, EMAIL, nav } from "@/lib/site";
+import { BRAND, EMAIL, PARTNER, nav } from "@/lib/site";
 import { btnDark } from "./sections";
 
 function Logo() {
@@ -37,6 +37,7 @@ export function Footer() {
         <div className="md:col-span-2">
           <Logo />
           <p className="mt-5 max-w-sm text-muted-foreground">Helping authors and publishers turn great books into discoverable stories.</p>
+          <p className="mt-3 text-xs text-muted-foreground">Founded by {BRAND} &amp; {PARTNER}</p>
           <a href={`mailto:${EMAIL}`} className="mt-4 inline-block font-medium hover:text-gold">{EMAIL}</a>
         </div>
         <div className="flex flex-col gap-2">
